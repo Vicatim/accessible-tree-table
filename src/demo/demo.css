@@ -1,0 +1,54 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  background: #ffffff;
+  color: #1a1d24;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    background: #12151c;
+    color: #eef1f6;
+  }
+}
+body {
+  margin: 0;
+}
+.demo {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+.demo h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+}
+.demo-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+.demo-actions button {
+  font: inherit;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.demo-actions button:focus-visible {
+  outline: 3px solid #1f4fbf;
+  outline-offset: 2px;
+}
+.demo-keys {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.25rem 1rem;
+}
+.demo-keys dt {
+  font-weight: 600;
+}
+.demo-keys dd {
+  margin: 0;
+}
